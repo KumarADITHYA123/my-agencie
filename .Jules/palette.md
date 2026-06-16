@@ -1,0 +1,3 @@
+## 2023-10-24 - [Accessible Testimonials & Stats Counter]
+**Learning:** Animated numbers in stats sections can trigger motion sickness or be distracting for some users. Providing a fallback to static numbers using `prefers-reduced-motion` is crucial for accessibility. Also, wrapping quotes in semantic `<blockquote>` and `<cite>` tags makes screen readers convey the structure properly, and hiding decorative stars with `aria-hidden` and providing a single `aria-label` prevents screen readers from redundantly announcing "star image" 5 times.
+**Action:** Always wrap stats counters in a `prefers-reduced-motion` check and group decorative repetitive icons (like stars) into a single ARIA label for screen readers.
