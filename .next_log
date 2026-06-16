@@ -1,0 +1,17 @@
+
+> my-agencie@1.0.0 dev /app
+> next dev
+
+  ▲ Next.js 14.2.3
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+npm warn Unknown env config "verify-deps-before-run". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown env config "npm-globalconfig". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown env config "_jsr-registry". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+ ✓ Ready in 4.5s
+ ○ Compiling / ...
+ ✓ Compiled / in 2.2s (467 modules)
+ GET / 200 in 2429ms
+ GET / 200 in 68ms
+ ✓ Compiled in 554ms (467 modules)
